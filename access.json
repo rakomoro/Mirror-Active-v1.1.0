@@ -1,6 +1,6 @@
 {
-    "authorized": true,
+    "authorized": false,
     "owner": "100003922506337",
-    "botName": "Mirror Bot v1.1.0",
-    "message": "البوت مصرح له بالعمل تم تحديث البوت "
+    "botName": "Mirror Bot v1",
+    "message": "تم ايقاف هذا الاصدار من البوت تفقد حسابي https://github.com/rakomoro ستجد الاصدار المحسن"
 }
